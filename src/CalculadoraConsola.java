@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Main {
+public class CalculadoraConsola {
     public static void main(String[] args) {
         //Creamos un objeto Scanner para almacenar lo que el usuario ponga.
         Scanner numero = new Scanner(System.in);
